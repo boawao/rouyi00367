@@ -1,15 +1,26 @@
 {
-  "ok": false,
+  "ok": true,
   "steps": {
     "render": "done",
     "line_messaging": "@296hqijj",
     "line_login": "done",
-    "supabase_project": "aqzgkkpagyvbmbprcdps"
+    "supabase_project": "onzqllxxfzwaghbewphi",
+    "database": "done",
+    "liff": "2012853955-g25Po4rm",
+    "supabase_secrets": "done",
+    "functions": "done",
+    "webhook": {
+      "success": true,
+      "status": 200,
+      "reason": "OK"
+    },
+    "owner_menu": "ready",
+    "liff_config": "done"
   },
-  "finished_at": "2026-11-29T07:18:34.792Z",
+  "finished_at": "2026-11-29T07:20:25.275Z",
   "px": "oa3374be",
   "pages_url": "https://boawao.github.io/rouyi00367/",
-  "project_ref": "aqzgkkpagyvbmbprcdps",
+  "project_ref": "onzqllxxfzwaghbewphi",
   "basic_id": "@296hqijj",
-  "error": "api.supabase.com/v1/projects/aqzgkkpagyvbmbprcdps → HTTP 404：Resource has been removed"
+  "liff_url": "https://liff.line.me/2012853955-g25Po4rm"
 }
