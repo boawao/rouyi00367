@@ -1,0 +1,14 @@
+{
+  "ok": false,
+  "steps": {
+    "render": "done",
+    "line_messaging": "@296hqijj",
+    "line_login": "done"
+  },
+  "finished_at": "2026-11-29T07:10:59.711Z",
+  "px": "oa3374be",
+  "pages_url": "https://boawao.github.io/rouyi00367/",
+  "project_ref": null,
+  "basic_id": "@296hqijj",
+  "error": "Supabase Token 不能用（HTTP 403：Missing required permission(s): organizations_read）：請到 Supabase 的 Access Tokens 重新產生一組再試一次"
+}
