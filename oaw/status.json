@@ -6,10 +6,10 @@
     "line_login": "done",
     "supabase_project": "aqzgkkpagyvbmbprcdps"
   },
-  "finished_at": "2026-11-29T07:13:33.834Z",
+  "finished_at": "2026-11-29T07:18:34.792Z",
   "px": "oa3374be",
   "pages_url": "https://boawao.github.io/rouyi00367/",
   "project_ref": "aqzgkkpagyvbmbprcdps",
   "basic_id": "@296hqijj",
-  "error": "api.supabase.com/v1/projects/aqzgkkpagyvbmbprcdps/database/query → HTTP 400：Failed to run sql query: ERROR: 25006: cannot execute CREATE TABLE in a read-only transaction "
+  "error": "api.supabase.com/v1/projects/aqzgkkpagyvbmbprcdps → HTTP 404：Resource has been removed"
 }
